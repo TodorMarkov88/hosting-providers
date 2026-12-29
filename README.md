@@ -13,7 +13,7 @@ There are many great hosting companies we haven't covered yet. That's where you 
 
 - [TPC Hosting](https://hostingsift.com/hosting/tpc-hosting) — Shared, VPS, Reseller, WordPress (15 plans)
 - [CubePath](https://hostingsift.com/hosting/cubepath) — VPS, Cloud, Dedicated (70 plans)
-- [Antihost](https://hostingsift.com/hosting/antihost) — Shared, VPS, WordPress, Agency (45 plans)
+- [AntiHost](https://hostingsift.com/hosting/antihost) — Shared, VPS, WordPress, Agency (45 plans)
 - [Verpex](https://hostingsift.com/hosting/verpex) — Shared, VPS, Reseller, WordPress, Website Builder (35 plans)
 - [Godlike.Host](https://hostingsift.com/hosting/godlike-host) — VPS, Dedicated, Game Server (437 plans)
 
@@ -27,7 +27,7 @@ There are many great hosting companies we haven't covered yet. That's where you 
 |----------|-------|--------|
 | [A2 Hosting](https://hostingsift.com/hosting/a2-hosting) | Shared, VPS, Dedicated, Reseller, WordPress | Global |
 | [Amazon Lightsail](https://hostingsift.com/hosting/aws) | VPS, Cloud | Global |
-| [Antihost](https://hostingsift.com/hosting/antihost) | Shared, VPS, WordPress, Agency | US/EU *(recently added)* |
+| [AntiHost](https://hostingsift.com/hosting/antihost) | Shared, VPS, WordPress, Agency | US/EU *(recently added)* |
 | [Bluehost](https://hostingsift.com/hosting/bluehost) | Shared, VPS, Dedicated, WordPress, WooCommerce | US |
 | [ChemiCloud](https://hostingsift.com/hosting/chemicloud) | Shared, Cloud, Reseller, WordPress | Global |
 | [Cloudways](https://hostingsift.com/hosting/cloudways) | Cloud | Global |
